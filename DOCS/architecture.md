@@ -1,3 +1,4 @@
+```mermaid
 flowchart TB
   subgraph L0["1 · People and screens"]
     direction LR
@@ -74,3 +75,4 @@ flowchart TB
   vllm --> monitor
   classDef built stroke-width:2px
   classDef todo stroke-dasharray:5 5
+  ```
